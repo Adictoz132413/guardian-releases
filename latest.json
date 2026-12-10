@@ -1,7 +1,7 @@
 {
-    "version":  "0.9.30",
-    "url":  "https://github.com/Adictoz132413/guardian-releases/releases/download/v0.9.30/Guardian-Setup-0.9.30.exe",
-    "sha256":  "fafeee3e499810a09f13bb1c439917fad0b578bee27b6eb889c491b13596bd94",
-    "notas":  "YouTube y las páginas de tu lista blanca ya no se oscurecen. En nivel Normal, lo dudoso no oscurece la pantalla: la IA solo actúa ante lo explícito.",
-    "fecha":  "2026-11-21T02:18:04.9154529Z"
+    "version":  "0.9.32",
+    "url":  "https://github.com/Adictoz132413/guardian-releases/releases/download/v0.9.32/Guardian-Setup-0.9.32.exe",
+    "sha256":  "0b22a0e41b45c5f02fedaf10c2e743c93817d47a284beb71c08bed4e69ba960d",
+    "notas":  "Programas y juegos con horario: fuera de sus horas, Guardian los cierra (con aviso 10 minutos antes). Varios horarios por programa. Candado unido con el celular.",
+    "fecha":  "2026-12-10T02:11:55.1131384Z"
 }
