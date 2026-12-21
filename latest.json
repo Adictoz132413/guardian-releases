@@ -1,7 +1,7 @@
 {
-    "version":  "0.9.32",
-    "url":  "https://github.com/Adictoz132413/guardian-releases/releases/download/v0.9.32/Guardian-Setup-0.9.32.exe",
-    "sha256":  "0b22a0e41b45c5f02fedaf10c2e743c93817d47a284beb71c08bed4e69ba960d",
-    "notas":  "Programas y juegos con horario: fuera de sus horas, Guardian los cierra (con aviso 10 minutos antes). Varios horarios por programa. Candado unido con el celular.",
-    "fecha":  "2026-12-10T02:11:55.1131384Z"
+    "version":  "0.9.33",
+    "url":  "https://github.com/Adictoz132413/guardian-releases/releases/download/v0.9.33/Guardian-Setup-0.9.33.exe",
+    "sha256":  "927b2f6adeb8a8b22ea333e1b0cdbdb419eac7a460428b40e3e4d0fa9148fd2b",
+    "notas":  "Tus objetivos y logros del celular ahora también se ven en la página Diario del PC (solo para ver; se cambian en el celular).",
+    "fecha":  "2026-12-21T01:29:58.6591165Z"
 }
